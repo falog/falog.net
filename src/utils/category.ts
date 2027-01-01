@@ -3,6 +3,5 @@ export const categoryGroups = {
   web: ['web'],
   languages: ['english', 'russian'],
   personalprojects: ['falkoe'],
-  wazzefalradio: ['wazzefalradio'],
   others: ['daily', 'blog', 'other'],
 } as const;

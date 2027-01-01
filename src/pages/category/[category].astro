@@ -8,9 +8,10 @@ import FormattedDate from '../../components/FormattedDate.astro';
 type CategoryKey = keyof typeof categoryGroups;
 
 export async function getStaticPaths() {
-  return Object.keys(categoryGroups).map((c) => ({
-    params: { category: c },
+  const paths = Object.keys(categoryGroups).map(category => ({
+    params: { category },
   }));
+  return paths;
 }
 
 const { category } = Astro.params as { category: CategoryKey };
@@ -50,6 +51,8 @@ const categoryDescriptions = {
 <Layout
   title={categoryLabels[category]}
   description={categoryDescriptions[category]}
+  noindex={filtered.length === 0}
+>
   <p
   >{categoryDescriptions[category]}
 
