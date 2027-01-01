@@ -4,21 +4,23 @@ import Layout from '../layouts/BlogPost.astro';
 <html lang="ja">
   <head>
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>404 | ふぁろぐねっと</title>
   </head>
   <body>
     <h1>404 - ページが見つかりません</h1>
     <p>お探しのページは存在しないか、移動しました。</p>
+    <div style="aspect-ratio: 16/9; max-width: 560px;">
     <iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/PVrmWFisFck"
-    title="404エラー【Flashアニメ】"
-    frameborder="0"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen
+        style="width: 100%; height: 100%;"
+        src="https://www.youtube.com/embed/PVrmWFisFck"
+        title="404エラー【Flashアニメ】"
+        frameborder="0"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
     ></iframe>
+</div>
     <p><a href="/">トップへ戻る</a></p>
   </body>
 </html>
