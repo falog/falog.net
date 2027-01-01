@@ -6,13 +6,20 @@ import { defineConfig } from 'astro/config';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
-
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://falog.net/',
-  markdown: {
-    remarkPlugins: [remarkMath],
-    rehypePlugins: [rehypeKatex],
-  },
-	integrations: [mdx(), sitemap()],
+	markdown: {
+		remarkPlugins: [remarkMath],
+		rehypePlugins: [rehypeKatex],
+	},
+	integrations: [
+		mdx(),
+		sitemap({
+			serialize(item) {
+				item.lastmod = new Date().toISOString();
+				return item;
+			},
+		}),
+	],
 });
